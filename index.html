@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+
+  <!-- HERO SECTION -->
+ <header class="hero">
+    <img src="profile.jpg" class="profile">
+  <h1>Hi, I'm Jithin Jose</h1>
+ <p id="typing"></p>
+  <a href="#projects" class="btn">View My Projects</a>
+<a href="cv.pdf" target="_blank" class="resume-btn">
+  👁 View Resume
+</a>
+
+</header>
+
+
+  <!-- ABOUT -->
+  <section id="about">
+  <h2>About Me</h2>
+    <p>
+     I am a BCA graduate passionate about Full Stack Development and building real-world web applications. I enjoy transforming ideas into functional, user-friendly solutions with a strong focus on performance, usability, and clean design.
+I have hands-on experience in web development, including frontend and backend development, database management, and building responsive, user-friendly web applications. I continuously enhance my skills by exploring modern technologies and working on real-world projects
+Projects
+✔ Random String Generator – A web application that generates secure random strings based on user input.
+✔ Text Translator App – An API-based application that translates text into different languages.
+✔ Event Management System – A web platform for managing events, bookings, and user details.
+✔ Personal Portfolio Website – A responsive portfolio built using HTML, CSS, and JavaScript.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+ <section id="skills">
+  <h2>Skills</h2>
+      
+  <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>Bootstrap</li>
+      <li>Django</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+ <section id="projects">
+  <h2>Projects</h2>
+
+ <div class="project-card">
+    <h3>Random String Generator</h3>
+
+    <p>
+        A web application that generates secure random strings based on user input.
+    </p>
+    <div class="slider">
+    <img id="slide" src="images/random1.png" alt="Screenshot">
+
+    <div class="slider-controls">
+        <button onclick="prevSlide()">❮</button>
+        <span id="counter">1/2</span>
+        <button onclick="nextSlide()">❯</button>
+    </div>
+</div>
+    
+
+    <a href="https://github.com/Jithin-03/random-string-generator" target="_blank" class="btn">
+        GitHub Repository
+    </a>
+   
+</div>
+</div>
+
+  <div class="project-card">
+    <h3>Text Translator App</h3>
+    <p>
+      An API-based application that translates text into different languages.
+    </p>
+     <div class="slider">
+    <img id="translator-slide" src="images/translator1.png" alt="Translator Screenshot">
+
+    <div class="slider-controls">
+        <button onclick="prevTranslator()">❮</button>
+        <span id="translator-counter">1/3</span>
+        <button onclick="nextTranslator()">❯</button>
+    </div>
+    </div>
+
+
+<a href="https://github.com/Jithin-03/text-translator"
+   target="_blank"
+   class="btn">
+   GitHub Repository
+</a>
+</div>
+
+  <div class="project-card">
+    <h3>Event Management System</h3>
+    <p>A web platform for managing events, bookings, and user details.</p>
+    <div class="slider">
+    <img id="event-slide" src="images/event1.png" alt="Event Management Screenshot">
+
+    <div class="slider-controls">
+        <button onclick="prevEvent()">❮</button>
+        <span id="event-counter">1/6</span>
+        <button onclick="nextEvent()">❯</button>
+    </div>
+</div>
+
+
+    <a href="https://github.com/Jithin-03/event-management-system"
+       target="_blank"
+       class="btn">
+       GitHub Repository
+    </a>
+</div>
+
+</section>
+
+  <!-- CONTACT -->
+ <section id="contact">
+  <h2>Connect With Me</h2>
+
+  <div class="social-links">
+
+    <a href="https://github.com/Jithin-03" target="_blank">
+      <i class="fab fa-github"></i> GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/jithin-jose-410428307?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+      <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+
+    <a href="https://instagram.com/__jithin._03" target="_blank">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+
+    <a href="mailto:jithinjose1098@gmail.com">
+      <i class="fas fa-envelope"></i> Email
+    </a>
+
+    
+
+  </div>
+</section>
+<footer>
+    <p>&copy; 2026 Jithin Jose All Rights Reserved.</p>
+
+    <div class="social-icons">
+        <a href="https://github.com/Jithin-03" target="_blank">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/jithin-jose-410428307" target="_blank">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="https://instagram.com/__jithin._03" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+</footer>
+<script>
+
+// Random String Generator
+
+const images = [
+    "images/random1.png",
+    "images/random2.png"
+];
+
+let current = 0;
+
+function showSlide(index){
+    document.getElementById("slide").src = images[index];
+    document.getElementById("counter").innerText =
+    `${index + 1}/${images.length}`;
+}
+
+function nextSlide(){
+    current = (current + 1) % images.length;
+    showSlide(current);
+}
+
+function prevSlide(){
+    current = (current - 1 + images.length) % images.length;
+    showSlide(current);
+}
+
+
+// Text Translator
+
+const translatorImages = [
+    "images/translator1.png",
+    "images/translator2.png",
+    "images/translator3.png"
+];
+
+let translatorCurrent = 0;
+
+function showTranslator(index){
+    document.getElementById("translator-slide").src = translatorImages[index];
+    document.getElementById("translator-counter").innerText =
+    `${index + 1}/${translatorImages.length}`;
+}
+
+function nextTranslator(){
+    translatorCurrent = (translatorCurrent + 1) % translatorImages.length;
+    showTranslator(translatorCurrent);
+}
+
+function prevTranslator(){
+    translatorCurrent = (translatorCurrent - 1 + translatorImages.length) % translatorImages.length;
+    showTranslator(translatorCurrent);
+}
+
+
+
+const eventImages = [
+    "images/event1.png",
+    "images/event2.png",
+    "images/event3.png",
+    "images/event4.png",
+    "images/event5.png",
+    "images/event6.png"
+];
+
+let eventCurrent = 0;
+
+function showEvent(index){
+    document.getElementById("event-slide").src = eventImages[index];
+    document.getElementById("event-counter").innerText =
+    `${index + 1}/${eventImages.length}`;
+}
+
+function nextEvent(){
+    eventCurrent = (eventCurrent + 1) % eventImages.length;
+    showEvent(eventCurrent);
+}
+
+function prevEvent(){
+    eventCurrent = (eventCurrent - 1 + eventImages.length) % eventImages.length;
+    showEvent(eventCurrent);
+}
+const text = "Full Stack Developer | Django Developer | Web Developer";
+
+let i = 0;
+
+function typeWriter(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter,80);
+    }
+}
+
+typeWriter();
+
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
