@@ -305,3 +305,51 @@ section{
     transform:scale(1.02);
     box-shadow:0 0 20px cyan;
 }
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .profile {
+        width: 140px;
+        height: 140px;
+    }
+
+    .btn,
+    .resume-btn {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+    }
+
+    .project-images img,
+    .slider img {
+        width: 100%;
+        height: auto;
+    }
+
+    .project-card {
+        margin: 20px 10px;
+    }
+
+    .social-icons a {
+        font-size: 24px;
+        margin: 0 10px;
+    }
+}
